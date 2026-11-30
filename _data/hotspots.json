@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:09:33.707Z",
+  "updatedAt": "2026-11-30T04:43:25.566Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "《下一个是谁》第七季（6）",
-        "url": "https://b23.tv/BV15Q1WzRENh",
-        "hot": 2771425,
-        "rank": 1
-      },
-      {
-        "title": "刷新新地点~再三声明！选择中文和日文，无任何不良引导！！",
-        "url": "https://b23.tv/BV13T1JzuEeJ",
-        "hot": 4092221,
-        "rank": 2
-      },
-      {
-        "title": "长得帅就要被网爆么?",
-        "url": "https://b23.tv/BV11AyUz6E6h",
-        "hot": 3141672,
-        "rank": 3
-      },
-      {
-        "title": "吴 众",
-        "url": "https://b23.tv/BV1xvykzsEPv",
-        "hot": 3431347,
-        "rank": 4
-      },
-      {
-        "title": "《绝区零》挽昼EP | Triple Threat",
-        "url": "https://b23.tv/BV1dQ1AzPE8k",
-        "hot": 1411272,
-        "rank": 5
-      },
-      {
-        "title": "“MJ宇宙之最正能量的一集”",
-        "url": "https://b23.tv/BV1euy6zeEDx",
-        "hot": 2053405,
-        "rank": 6
-      },
-      {
-        "title": "在B站就能玩到的搜打撤游戏，点击即玩！【B站AI创造公开赛】",
-        "url": "https://b23.tv/BV1CV1szzEWt",
-        "hot": 628380,
-        "rank": 7
-      },
-      {
-        "title": "东北话魔仙",
-        "url": "https://b23.tv/BV1om1Wz4E7C",
-        "hot": 3215469,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
