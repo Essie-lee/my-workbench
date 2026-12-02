@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:32:05.523Z",
+  "updatedAt": "2026-12-02T18:45:26.842Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
-        "url": "https://b23.tv/BV1oa1SzYESK",
-        "hot": 2734892,
-        "rank": 1
-      },
-      {
-        "title": "我不仅用了屏障，还修改了Minecraft",
-        "url": "https://b23.tv/BV1wM1uzZEKe",
-        "hot": 3073488,
-        "rank": 2
-      },
-      {
-        "title": "《你大爷还是你大爷》【bilibili次元干杯】",
-        "url": "https://b23.tv/BV13f12zEERX",
-        "hot": 5473276,
-        "rank": 3
-      },
-      {
-        "title": "“有些缘分命中注定”",
-        "url": "https://b23.tv/BV1KW1HzKENK",
-        "hot": 5038217,
-        "rank": 4
-      },
-      {
-        "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-        "url": "https://b23.tv/BV1Xf1xzoEiG",
-        "hot": 4603934,
-        "rank": 5
-      },
-      {
-        "title": "7秒半的视频做1年？陶阿狗君的幕后有多离谱？",
-        "url": "https://b23.tv/BV1Ci1Az5EsP",
-        "hot": 5111889,
-        "rank": 6
-      },
-      {
-        "title": "羊的驯化：如何同时征服人类的胃和虚荣心？",
-        "url": "https://b23.tv/BV1HY1GzMEBB",
-        "hot": 4370501,
-        "rank": 7
-      },
-      {
-        "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
-        "url": "https://b23.tv/BV1Ha1gzcEti",
-        "hot": 1440993,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
