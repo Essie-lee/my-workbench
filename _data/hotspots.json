@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:45:26.842Z",
+  "updatedAt": "2026-12-03T22:28:55.482Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,7 +29,56 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [],
+    "bilibili": [
+      {
+        "title": "《我乘着风飞过来》素不相识的网友一人一句",
+        "url": "https://b23.tv/BV1Mr1ezGEva",
+        "hot": 2163183,
+        "rank": 1
+      },
+      {
+        "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+        "url": "https://b23.tv/BV1FR1azREJk",
+        "hot": 2888135,
+        "rank": 2
+      },
+      {
+        "title": "《不完全燃烧》首曝PV | 原爆点",
+        "url": "https://b23.tv/BV1Y11kzrEMd",
+        "hot": 4367711,
+        "rank": 3
+      },
+      {
+        "title": "此心已尽，此路无悔，此局皆好！",
+        "url": "https://b23.tv/BV1uT1QzbEmM",
+        "hot": 1228539,
+        "rank": 4
+      },
+      {
+        "title": "多 动 症 4.0（宋老虎番外篇）",
+        "url": "https://b23.tv/BV1dhyrzME9J",
+        "hot": 3375243,
+        "rank": 5
+      },
+      {
+        "title": "德国正面临最大危机",
+        "url": "https://b23.tv/BV1g31hzKE31",
+        "hot": 2105870,
+        "rank": 6
+      },
+      {
+        "title": "Hello大家好，我是来自XLG的ZmjjKK",
+        "url": "https://b23.tv/BV1FM1XzmEep",
+        "hot": 2044019,
+        "rank": 7
+      },
+      {
+        "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
+        "url": "https://b23.tv/BV1q91DzMEDw",
+        "hot": 2276069,
+        "rank": 8
+      }
+    ],
     "baidu": [],
     "douyin": [
       {
