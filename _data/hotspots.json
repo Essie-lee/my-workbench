@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:52:42.344Z",
+  "updatedAt": "2026-12-06T04:29:27.319Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,7 +29,56 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [],
+    "bilibili": [
+      {
+        "title": "《原神》7.3版本PV：「她所眷爱的世界」",
+        "url": "https://b23.tv/BV1eTkxzQEo7",
+        "hot": 3526056,
+        "rank": 1
+      },
+      {
+        "title": "买瓜剧组的日常",
+        "url": "https://b23.tv/BV1czkzzMEip",
+        "hot": 2225269,
+        "rank": 2
+      },
+      {
+        "title": "《我乘着风飞过来》素不相识的网友一人一句",
+        "url": "https://b23.tv/BV1Mr1ezGEva",
+        "hot": 3704991,
+        "rank": 3
+      },
+      {
+        "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+        "url": "https://b23.tv/BV1FR1azREux",
+        "hot": 7540016,
+        "rank": 4
+      },
+      {
+        "title": "《不完全燃烧》首曝PV | 原爆点",
+        "url": "https://b23.tv/BV1Y11kzrEMd",
+        "hot": 7011308,
+        "rank": 5
+      },
+      {
+        "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+        "url": "https://b23.tv/BV1mVkyz8EvQ",
+        "hot": 3352824,
+        "rank": 6
+      },
+      {
+        "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+        "url": "https://b23.tv/BV1gYkpzME33",
+        "hot": 518417,
+        "rank": 7
+      },
+      {
+        "title": "用抽纸盒做的遥控船，把自己逗乐了",
+        "url": "https://b23.tv/BV1GEkrz8EJo",
+        "hot": 3405530,
+        "rank": 8
+      }
+    ],
     "baidu": [],
     "douyin": [
       {
