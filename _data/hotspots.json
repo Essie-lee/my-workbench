@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:50:03.353Z",
+  "updatedAt": "2026-12-08T08:47:27.010Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "《原神》7.3版本PV：「她所眷爱的世界」",
-        "url": "https://b23.tv/BV1eTkxzQEo7",
-        "hot": 3742432,
-        "rank": 1
-      },
-      {
-        "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-        "url": "https://b23.tv/BV1gYkpzME33",
-        "hot": 679210,
-        "rank": 2
-      },
-      {
-        "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
-        "url": "https://b23.tv/BV1GmkWz1EAQ",
-        "hot": 1869597,
-        "rank": 3
-      },
-      {
-        "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
-        "url": "https://b23.tv/BV1mVkyz8EvQ",
-        "hot": 4096166,
-        "rank": 4
-      },
-      {
-        "title": "网络热传生物鉴定 第66期",
-        "url": "https://b23.tv/BV1sF1rzWERJ",
-        "hot": 2358199,
-        "rank": 5
-      },
-      {
-        "title": "我确实拿这卡没办法【水无月菌】",
-        "url": "https://b23.tv/BV156kYzVEqB",
-        "hot": 1671971,
-        "rank": 6
-      },
-      {
-        "title": "买瓜剧组的日常",
-        "url": "https://b23.tv/BV1czkzzMEip",
-        "hot": 2419714,
-        "rank": 7
-      },
-      {
-        "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-        "url": "https://b23.tv/BV1FR1azREux",
-        "hot": 8658961,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
