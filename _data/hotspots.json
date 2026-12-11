@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:44:24.618Z",
+  "updatedAt": "2026-12-11T12:28:21.995Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -33,49 +33,49 @@
       {
         "title": "沈腾·斯内普在霍格沃茨的第一堂课",
         "url": "https://b23.tv/BV1uPCvzzEGC",
-        "hot": 4668969,
+        "hot": 7411204,
         "rank": 1
-      },
-      {
-        "title": "《无限大》游戏内容介绍",
-        "url": "https://b23.tv/BV1QWkXzdEAe",
-        "hot": 8782127,
-        "rank": 2
       },
       {
         "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
         "url": "https://b23.tv/BV1YvkSzDENs",
-        "hot": 1525481,
+        "hot": 1938279,
+        "rank": 2
+      },
+      {
+        "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+        "url": "https://b23.tv/BV15dCizXEmN",
+        "hot": 2710090,
         "rank": 3
       },
       {
-        "title": "行吧",
-        "url": "https://b23.tv/BV1TACczGEoD",
-        "hot": 3722026,
+        "title": "日月双轮弹指改，“扎啤”二字逐家寻",
+        "url": "https://b23.tv/BV1BxCcz4EXR",
+        "hot": 3356949,
         "rank": 4
       },
       {
         "title": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
         "url": "https://b23.tv/BV1SqkfzgELV",
-        "hot": 2036325,
+        "hot": 2646540,
         "rank": 5
       },
       {
-        "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
-        "url": "https://b23.tv/BV15dCizXEmN",
-        "hot": 1743058,
+        "title": "行吧",
+        "url": "https://b23.tv/BV1TACczGEoD",
+        "hot": 4338083,
         "rank": 6
       },
       {
-        "title": "日月双轮弹指改，“扎啤”二字逐家寻",
-        "url": "https://b23.tv/BV1BxCcz4EXR",
-        "hot": 2288787,
+        "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
+        "url": "https://b23.tv/BV16XChzJEDN",
+        "hot": 2190718,
         "rank": 7
       },
       {
-        "title": "《归环》「再日谈测试」招募实机PV",
-        "url": "https://b23.tv/BV1gE1Wz7EwV",
-        "hot": 7696466,
+        "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+        "url": "https://b23.tv/BV15ikQzZET6",
+        "hot": 3661141,
         "rank": 8
       }
     ],
