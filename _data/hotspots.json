@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:12:22.306Z",
+  "updatedAt": "2026-12-15T17:13:46.623Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
-        "url": "https://b23.tv/BV1pTyAz3EHY",
-        "hot": 1200922,
-        "rank": 1
-      },
-      {
-        "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
-        "url": "https://b23.tv/BV19ECLztELy",
-        "hot": 3750218,
-        "rank": 2
-      },
-      {
-        "title": "《猫咪代码解析》",
-        "url": "https://b23.tv/BV1AECxzTEbv",
-        "hot": 4413008,
-        "rank": 3
-      },
-      {
-        "title": "如何造假一件国宝？",
-        "url": "https://b23.tv/BV1vzCtzaECm",
-        "hot": 2096264,
-        "rank": 4
-      },
-      {
-        "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-        "url": "https://b23.tv/BV1uPCvzzEGC",
-        "hot": 11889736,
-        "rank": 5
-      },
-      {
-        "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-        "url": "https://b23.tv/BV1AcC4zzEhA",
-        "hot": 530797,
-        "rank": 6
-      },
-      {
-        "title": "我用10000张卡纸，做星月夜",
-        "url": "https://b23.tv/BV1J8CtzBE6k",
-        "hot": 3005913,
-        "rank": 7
-      },
-      {
-        "title": "《绝区零》绳网热门丨发牌888",
-        "url": "https://b23.tv/BV19ZCszQEFD",
-        "hot": 1365317,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
