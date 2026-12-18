@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:39:55.524Z",
+  "updatedAt": "2026-12-18T02:53:53.891Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-        "url": "https://b23.tv/BV1qPCFzQEBR",
-        "hot": 2905911,
-        "rank": 1
-      },
-      {
-        "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
-        "url": "https://b23.tv/BV1JGCQzMECs",
-        "hot": 2821923,
-        "rank": 2
-      },
-      {
-        "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-        "url": "https://b23.tv/BV12cUTzvEWa",
-        "hot": 2025977,
-        "rank": 3
-      },
-      {
-        "title": "《卫青传》实机首曝宣传片",
-        "url": "https://b23.tv/BV11sCRzdEA2",
-        "hot": 5623704,
-        "rank": 4
-      },
-      {
-        "title": "“福尔摩斯”会不会请神上身？【小约翰】",
-        "url": "https://b23.tv/BV1MUCxzmEQy",
-        "hot": 3153870,
-        "rank": 5
-      },
-      {
-        "title": "“起初人们以为只是一场普通的雪...”",
-        "url": "https://b23.tv/BV1GwUPzuE2a",
-        "hot": 2753242,
-        "rank": 6
-      },
-      {
-        "title": "本期规则：一人只能说一个字！！！",
-        "url": "https://b23.tv/BV1eBUPzCEfz",
-        "hot": 1495018,
-        "rank": 7
-      },
-      {
-        "title": "假如你每年增长一岁，会怎样？",
-        "url": "https://b23.tv/BV153C1zyEvx",
-        "hot": 5670815,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
