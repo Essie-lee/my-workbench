@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:50:32.608Z",
+  "updatedAt": "2026-12-20T02:32:48.268Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,7 +29,56 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [],
+    "bilibili": [
+      {
+        "title": "《我家闹人了》",
+        "url": "https://b23.tv/BV1XAmRz1EQy",
+        "hot": 5027010,
+        "rank": 1
+      },
+      {
+        "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+        "url": "https://b23.tv/BV1oxmZz4EPL",
+        "hot": 3502540,
+        "rank": 2
+      },
+      {
+        "title": "“雨爱，但是冻雨”",
+        "url": "https://b23.tv/BV1kcUvzuEuW",
+        "hot": 5115737,
+        "rank": 3
+      },
+      {
+        "title": "蜈 ！蚣 ！船 ！！！",
+        "url": "https://b23.tv/BV1DAmDzFEtQ",
+        "hot": 2781063,
+        "rank": 4
+      },
+      {
+        "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
+        "url": "https://b23.tv/BV19iC2zjEKZ",
+        "hot": 807269,
+        "rank": 5
+      },
+      {
+        "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+        "url": "https://b23.tv/BV1cfUezrEzt",
+        "hot": 1919548,
+        "rank": 6
+      },
+      {
+        "title": "接下来便是众神的反攻时间!",
+        "url": "https://b23.tv/BV1QVUhzyEVs",
+        "hot": 1588129,
+        "rank": 7
+      },
+      {
+        "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+        "url": "https://b23.tv/BV1K6Utz8ECj",
+        "hot": 2287610,
+        "rank": 8
+      }
+    ],
     "baidu": [],
     "douyin": [
       {
