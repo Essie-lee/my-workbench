@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:32:48.268Z",
+  "updatedAt": "2026-12-21T02:50:54.163Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -31,51 +31,51 @@
     "weibo": [],
     "bilibili": [
       {
-        "title": "《我家闹人了》",
-        "url": "https://b23.tv/BV1XAmRz1EQy",
-        "hot": 5027010,
+        "title": "《你看我像啥》",
+        "url": "https://b23.tv/BV1SzUaz1EgB",
+        "hot": 6120049,
         "rank": 1
       },
       {
         "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
         "url": "https://b23.tv/BV1oxmZz4EPL",
-        "hot": 3502540,
+        "hot": 4031557,
         "rank": 2
       },
       {
         "title": "“雨爱，但是冻雨”",
         "url": "https://b23.tv/BV1kcUvzuEuW",
-        "hot": 5115737,
+        "hot": 6668329,
         "rank": 3
-      },
-      {
-        "title": "蜈 ！蚣 ！船 ！！！",
-        "url": "https://b23.tv/BV1DAmDzFEtQ",
-        "hot": 2781063,
-        "rank": 4
       },
       {
         "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
         "url": "https://b23.tv/BV19iC2zjEKZ",
-        "hot": 807269,
-        "rank": 5
+        "hot": 1044142,
+        "rank": 4
       },
       {
         "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
         "url": "https://b23.tv/BV1cfUezrEzt",
-        "hot": 1919548,
+        "hot": 2415991,
+        "rank": 5
+      },
+      {
+        "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+        "url": "https://b23.tv/BV1WGUpzVEkW",
+        "hot": 2628664,
         "rank": 6
       },
       {
         "title": "接下来便是众神的反攻时间!",
         "url": "https://b23.tv/BV1QVUhzyEVs",
-        "hot": 1588129,
+        "hot": 1930418,
         "rank": 7
       },
       {
-        "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
-        "url": "https://b23.tv/BV1K6Utz8ECj",
-        "hot": 2287610,
+        "title": "《绝区零》耀嘉音EP | 十万次心跳",
+        "url": "https://b23.tv/BV1mSUez2Epe",
+        "hot": 1144108,
         "rank": 8
       }
     ],
