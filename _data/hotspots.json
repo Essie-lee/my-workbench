@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:50:54.163Z",
+  "updatedAt": "2026-12-22T04:33:31.030Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -31,51 +31,51 @@
     "weibo": [],
     "bilibili": [
       {
-        "title": "《你看我像啥》",
-        "url": "https://b23.tv/BV1SzUaz1EgB",
-        "hot": 6120049,
+        "title": "“雨爱，但是冻雨”",
+        "url": "https://b23.tv/BV1kcUvzuEuW",
+        "hot": 7456070,
         "rank": 1
       },
       {
-        "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
-        "url": "https://b23.tv/BV1oxmZz4EPL",
-        "hot": 4031557,
+        "title": "《你看我像啥》",
+        "url": "https://b23.tv/BV1SzUaz1EgB",
+        "hot": 6663404,
         "rank": 2
       },
       {
-        "title": "“雨爱，但是冻雨”",
-        "url": "https://b23.tv/BV1kcUvzuEuW",
-        "hot": 6668329,
+        "title": "小时候我就这样打架",
+        "url": "https://b23.tv/BV168U7zxEkC",
+        "hot": 2378886,
         "rank": 3
-      },
-      {
-        "title": "胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】",
-        "url": "https://b23.tv/BV19iC2zjEKZ",
-        "hot": 1044142,
-        "rank": 4
-      },
-      {
-        "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
-        "url": "https://b23.tv/BV1cfUezrEzt",
-        "hot": 2415991,
-        "rank": 5
       },
       {
         "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
         "url": "https://b23.tv/BV1WGUpzVEkW",
-        "hot": 2628664,
-        "rank": 6
+        "hot": 2999904,
+        "rank": 4
       },
       {
-        "title": "接下来便是众神的反攻时间!",
-        "url": "https://b23.tv/BV1QVUhzyEVs",
-        "hot": 1930418,
-        "rank": 7
+        "title": "根本没有这样的联动方式！！！！！",
+        "url": "https://b23.tv/BV1QWUxzaEam",
+        "hot": 1439059,
+        "rank": 5
       },
       {
         "title": "《绝区零》耀嘉音EP | 十万次心跳",
         "url": "https://b23.tv/BV1mSUez2Epe",
-        "hot": 1144108,
+        "hot": 1357822,
+        "rank": 6
+      },
+      {
+        "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+        "url": "https://b23.tv/BV1ovUBzkEGa",
+        "hot": 3117249,
+        "rank": 7
+      },
+      {
+        "title": "我们拍到了蓝鲸！",
+        "url": "https://b23.tv/BV1dAUJzQEUs",
+        "hot": 2224024,
         "rank": 8
       }
     ],
