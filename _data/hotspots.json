@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:35:59.868Z",
+  "updatedAt": "2026-12-26T03:33:01.083Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "「玲珑心愿」特别纪念PV",
-        "url": "https://b23.tv/BV11fUSzdEDQ",
-        "hot": 2338046,
-        "rank": 1
-      },
-      {
-        "title": "微光原创寓言·古埃及系列｜替法老疼的人",
-        "url": "https://b23.tv/BV1LmSNzJEdQ",
-        "hot": 8784939,
-        "rank": 2
-      },
-      {
-        "title": "群像的背后是更伟大的群像。",
-        "url": "https://b23.tv/BV1u7UQzYEuc",
-        "hot": 3116317,
-        "rank": 3
-      },
-      {
-        "title": "《猫咪代码开源》",
-        "url": "https://b23.tv/BV1ZfUDzyEtU",
-        "hot": 3700940,
-        "rank": 4
-      },
-      {
-        "title": "妈妈，只求你平安喜乐：",
-        "url": "https://b23.tv/BV1EsUozAE2E",
-        "hot": 3721001,
-        "rank": 5
-      },
-      {
-        "title": "根本没有这样的复联😭【复联5平行宇宙】",
-        "url": "https://b23.tv/BV1pgUrztETz",
-        "hot": 4989509,
-        "rank": 6
-      },
-      {
-        "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-        "url": "https://b23.tv/BV1cSUDzQEVo",
-        "hot": 1643050,
-        "rank": 7
-      },
-      {
-        "title": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
-        "url": "https://b23.tv/BV12PUCzuE8C",
-        "hot": 1853546,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
