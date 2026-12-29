@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:35:27.038Z",
+  "updatedAt": "2026-12-29T05:03:50.326Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,56 +29,7 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [
-      {
-        "title": "2027春晚小品《心病》- 烂梗篇",
-        "url": "https://b23.tv/BV1ZfSszkEgj",
-        "hot": 3499666,
-        "rank": 1
-      },
-      {
-        "title": "不该让奶奶看b站的",
-        "url": "https://b23.tv/BV1QiSLzqEJK",
-        "hot": 2249148,
-        "rank": 2
-      },
-      {
-        "title": "沈腾·斯内普与魁地奇比赛",
-        "url": "https://b23.tv/BV1UnSxztE3B",
-        "hot": 6370258,
-        "rank": 3
-      },
-      {
-        "title": "侠客行",
-        "url": "https://b23.tv/BV1TZSYzjENX",
-        "hot": 2168517,
-        "rank": 4
-      },
-      {
-        "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
-        "url": "https://b23.tv/BV1RiSMzWE3a",
-        "hot": 1840629,
-        "rank": 5
-      },
-      {
-        "title": "和Links徒步三天，拍出了影视飓风最长的一期",
-        "url": "https://b23.tv/BV1knSMzvEic",
-        "hot": 3535165,
-        "rank": 6
-      },
-      {
-        "title": "“祖国会记得我们，亲人会感激我们！\"",
-        "url": "https://b23.tv/BV1vBSHz8ELD",
-        "hot": 2397828,
-        "rank": 7
-      },
-      {
-        "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-        "url": "https://b23.tv/BV1cSUDzQEVo",
-        "hot": 5769496,
-        "rank": 8
-      }
-    ],
+    "bilibili": [],
     "baidu": [],
     "douyin": [
       {
