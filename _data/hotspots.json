@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:59:56.326Z",
+  "updatedAt": "2027-01-01T04:15:57.342Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -29,7 +29,56 @@
   },
   "items": {
     "weibo": [],
-    "bilibili": [],
+    "bilibili": [
+      {
+        "title": "Молчание",
+        "url": "https://b23.tv/BV16J1fzYEg1",
+        "hot": 4067334,
+        "rank": 1
+      },
+      {
+        "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+        "url": "https://b23.tv/BV1QE1ZzLEP7",
+        "hot": 2841107,
+        "rank": 2
+      },
+      {
+        "title": "舌尖上的中庭【绯铃角魔篇】【AI MV】",
+        "url": "https://b23.tv/BV1Xt2PzYEwc",
+        "hot": 2808317,
+        "rank": 3
+      },
+      {
+        "title": "在你首页上躺一会",
+        "url": "https://b23.tv/BV1Yw22znEgh",
+        "hot": 3867418,
+        "rank": 4
+      },
+      {
+        "title": "羊村第六季（1）",
+        "url": "https://b23.tv/BV1Fr2rzJEni",
+        "hot": 3389805,
+        "rank": 5
+      },
+      {
+        "title": "2026,你会如何描述这一年？",
+        "url": "https://b23.tv/BV1cv1ZzeER8",
+        "hot": 1259082,
+        "rank": 6
+      },
+      {
+        "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+        "url": "https://b23.tv/BV1gE1ZzLE8B",
+        "hot": 3145647,
+        "rank": 7
+      },
+      {
+        "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+        "url": "https://b23.tv/BV1JU2wz3Exb",
+        "hot": 2819175,
+        "rank": 8
+      }
+    ],
     "baidu": [],
     "douyin": [
       {
