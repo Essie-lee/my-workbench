@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:15:57.342Z",
+  "updatedAt": "2027-01-02T03:50:07.619Z",
   "sources": {
     "weibo": {
       "label": "微博热搜",
@@ -31,51 +31,51 @@
     "weibo": [],
     "bilibili": [
       {
-        "title": "Молчание",
-        "url": "https://b23.tv/BV16J1fzYEg1",
-        "hot": 4067334,
-        "rank": 1
-      },
-      {
-        "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-        "url": "https://b23.tv/BV1QE1ZzLEP7",
-        "hot": 2841107,
-        "rank": 2
-      },
-      {
-        "title": "舌尖上的中庭【绯铃角魔篇】【AI MV】",
-        "url": "https://b23.tv/BV1Xt2PzYEwc",
-        "hot": 2808317,
-        "rank": 3
-      },
-      {
         "title": "在你首页上躺一会",
         "url": "https://b23.tv/BV1Yw22znEgh",
-        "hot": 3867418,
-        "rank": 4
+        "hot": 4476163,
+        "rank": 1
       },
       {
         "title": "羊村第六季（1）",
         "url": "https://b23.tv/BV1Fr2rzJEni",
-        "hot": 3389805,
+        "hot": 4308411,
+        "rank": 2
+      },
+      {
+        "title": "《原神》特别EP -「雪落」MV",
+        "url": "https://b23.tv/BV1jH2KzLEki",
+        "hot": 2699021,
+        "rank": 3
+      },
+      {
+        "title": "【完整版】2027年天安门广场第一场升国旗仪式",
+        "url": "https://b23.tv/BV1Kt28zbEuA",
+        "hot": 1226414,
+        "rank": 4
+      },
+      {
+        "title": "《猫咪代码详解》",
+        "url": "https://b23.tv/BV1xV2yzNEgS",
+        "hot": 5646405,
         "rank": 5
       },
       {
-        "title": "2026,你会如何描述这一年？",
-        "url": "https://b23.tv/BV1cv1ZzeER8",
-        "hot": 1259082,
+        "title": "Молчание",
+        "url": "https://b23.tv/BV16J1fzYEg1",
+        "hot": 4673729,
         "rank": 6
       },
       {
-        "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
-        "url": "https://b23.tv/BV1gE1ZzLE8B",
-        "hot": 3145647,
+        "title": "舌尖上的中庭【绯铃角魔篇】【AI MV】",
+        "url": "https://b23.tv/BV1Xt2PzYEwc",
+        "hot": 3288247,
         "rank": 7
       },
       {
-        "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-        "url": "https://b23.tv/BV1JU2wz3Exb",
-        "hot": 2819175,
+        "title": "“出生那年，我80岁”——《如果人生反着过》",
+        "url": "https://b23.tv/BV1rv2rzpEYd",
+        "hot": 3562470,
         "rank": 8
       }
     ],
